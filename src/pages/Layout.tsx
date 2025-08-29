@@ -1,0 +1,22 @@
+import React from 'react'
+import Header from '../components/Header'
+import { Outlet } from 'react-router-dom'
+import Footer from '../components/Footer'
+
+const Layout = () => {
+  return (
+    <>
+      <header className='bg-[dodgerblue] w-full'>
+        <Header />
+      </header>
+      <main className='min-h-[100vh]'>
+        <Outlet />
+      </main>
+      <footer>
+        <Footer />
+      </footer>
+    </>
+  )
+}
+
+export default React.memo(Layout)
